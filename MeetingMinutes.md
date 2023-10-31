@@ -1,1 +1,47 @@
-Welcome to the SELT_Final_Project wiki!
+# 10/31/2023 In person meeting
+## Attended by Cole Arduser, Luke Farmer, Sam Loecke, and Sam Nicklaus
+
+### Absent:
+- None
+
+### Agenda:
+1. Discussing Project Features and start working through writing user stories for features in Connextra-syle	
+2. Discuss Lo-Fi UI diagrams
+3. Reach consensus on project concept and submit a short summary as a wiki	
+4. Make sure everyone has Pivotal Tracker	
+5. Need to make sure Ad and Dr. Johnson have observer access to Tracker account
+
+---
+
+## Minutes:
+
+### 1. Discussing Project Features and start working through writing user stories for features
+- **Discussion:**
+  - Reviewed different avenues for building our marketplace application
+- **Actions/Decisions:**
+  - eBay competitor
+  - Implement big features such as: bidding, bookmarking items, etc
+  - Complete list of features discussed posted in Teams
+
+### 2. Discuss Lo-Fi UI diagrams
+- **Discussion:**
+  - Categorized UI diagrams into categories for completion at a later date
+- **Actions/Decisions:**
+  - Categorized into Login screen, Home screen, Selling an item, searching for an item, shipping, user support, categories page?
+  - Start working on wireframe diagrams (Sam L)
+
+### 3. Discussed Roles In the Team
+  - Cole Arduser - SCRUM Master
+  - Luke Farmer - Product Owner
+  - Sam Nicklaus - Software Developer
+  - Sam Loecke - Software Developer
+---
+
+## Action Items:
+1. Need to design database to hold customer information (Sam N & Cole A)
+2. Need to translate features into storyboards (Luke F & Sam N)
+3. Talk to ad about features and additional recommendations (Sam N & Cole A)
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
