@@ -20,6 +20,9 @@ The website will make the customer money in a few, key ways: advertising, commis
 
 ![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
 
-![MicrosoftTeams-image (8)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6b1be801-4d73-43fd-bbb3-f482ce51bfbb)
+![MicrosoftTeams-image (9)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3afc95c7-4a6b-4900-bedd-57f11ab19a5d)
+
+![MicrosoftTeams-image (10)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3301d843-0a8c-4672-a50b-4a6155dcd63c)
+
 
 
