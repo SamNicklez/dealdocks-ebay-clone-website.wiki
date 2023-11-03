@@ -1,3 +1,36 @@
+# 11/2/2023 In person meeting
+## Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
+
+### Absent:
+- Cole Arduser, Reason unknown
+
+### Agenda:
+1. Make user stories
+2. Assign user story to sprints
+3. Finalize wiki
+4. Finalize Lo-Fi
+---
+
+## Minutes:
+
+### 1. Make user stories
+- **Discussion:**
+  - Brainstormed and converted our current features into user stories
+- **Actions/Decisions:**
+  - Go over points system tomorrow
+  - Assign tasks to sprints tomorrow
+
+### 2. Finalize Lo-Fi
+- **Discussion:**
+  - Created and improved on Lo-Fi diagrams
+
+## Action Items:
+1. Assign points tomorrow @ 10AM
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
+
 # 10/31/2023 In person meeting
 ## Attended by Cole Arduser, Luke Farmer, Sam Loecke, and Sam Nicklaus
 
