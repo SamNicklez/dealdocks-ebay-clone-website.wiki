@@ -1,3 +1,4 @@
+**Project Summary**
 The broad goal of this project is to create a Craigslist and Ebay Competitor. We are envisioning a UI and business model like that of EBay in the way that the sellers can post customizable listings with relative ease while the buyers are able to buy items confident they will receive what they desire or get their money back.  
 
 To reach these goals, we will implement features that focus on company-user interaction for the buyers by setting up a comprehensive FAQ page and place for buyers to report problems. For the sellers, we will create secure transactions that make sure the sellers are paid.  
