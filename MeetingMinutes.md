@@ -1,3 +1,5 @@
+## Minutes:
+
 # 11/2/2023 In person meeting
 ## Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
@@ -10,8 +12,6 @@
 3. Finalize wiki
 4. Finalize Lo-Fi
 ---
-
-## Minutes:
 
 ### 1. Make user stories
 - **Discussion:**
