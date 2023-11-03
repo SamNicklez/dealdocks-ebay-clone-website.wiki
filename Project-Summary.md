@@ -1,4 +1,3 @@
-
 #**Project Summary**
 
 
@@ -20,5 +19,7 @@ The website will make the customer money in a few, key ways: advertising, commis
 ![MicrosoftTeams-image (6)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
 
 ![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
+
+![MicrosoftTeams-image (8)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6b1be801-4d73-43fd-bbb3-f482ce51bfbb)
 
 
