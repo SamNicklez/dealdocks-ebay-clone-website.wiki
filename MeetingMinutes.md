@@ -1,5 +1,25 @@
 ## Minutes:
 
+# 11/6/2023 In person meeting
+## Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+### Absent:
+- None
+
+### Agenda:
+1. Assign user stories for sprint #1
+2. Set up environments so they are consistent across developers
+---
+
+## Action Items:
+1. Complete assigned user stories
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
+
+## Minutes:
+
 # 11/2/2023 In person meeting
 ## Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
