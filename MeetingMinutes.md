@@ -18,8 +18,6 @@
 
 **Minutes Prepared By:** Sam Nicklaus
 
-## Minutes:
-
 # 11/2/2023 In person meeting
 ## Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
