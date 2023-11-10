@@ -6,9 +6,8 @@
 - Test login information is as follows: **Username:** mainuser, **Password:** password
 - Code coverage: [Coverage Report](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html)
 
-*Description of the MVP*:
-- Briefly describe what the MVP includes, its features, and its significance in your project.
-- You might also want to mention any key decisions or highlights related to the development of the MVP.
+*Description*:
+-
 
 ---
 
