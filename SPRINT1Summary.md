@@ -13,29 +13,12 @@ Within this sprint, we successfully implemented essential features for navigatio
 
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
 - [Minimum Viable Product (MVP)](#minimum-viable-product)
-- [UI/Storyboard Sketches](#uistoryboard-sketches)
 - [Summary of Iteration](#summary-of-iteration)
   - [Completed Features](#completion-of-selected-features)
   - [Non-completed Features](#non-completed-features-for-sprint1)
   - [Problems or Issues Encountered](#problems-or-issues-encountered)
   - [Actions for Future Mitigation](#actions-for-future-mitigation)
-
----
-
-## UI/Storyboard Sketches
-
-![MicrosoftTeams-image (4)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/71de154b-aa78-4ef6-9270-f0e7b25d9b1e)
-
-![MicrosoftTeams-image (5)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/5cfd5ce4-6001-43ca-8cc0-27834405dfc9)
-
-![MicrosoftTeams-image (6)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
-
-![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
-
-![MicrosoftTeams-image (9)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3afc95c7-4a6b-4900-bedd-57f11ab19a5d)
-
-![MicrosoftTeams-image (10)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3301d843-0a8c-4672-a50b-4a6155dcd63c)
-
+- [UI/Storyboard Sketches](#uistoryboard-sketches)
 
 ## Summary of Iteration
 
@@ -65,3 +48,24 @@ Within this sprint, we successfully implemented essential features for navigatio
 
 - **Action 1**: Fill in Description of the action for improvement.
 - **Action 2**: Fill in Description of the action for improvement.
+
+## UI/Storyboard Sketches
+
+### Home Screen Sketch
+![MicrosoftTeams-image (4)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/71de154b-aa78-4ef6-9270-f0e7b25d9b1e)
+
+### User Profile Page Sketch
+![MicrosoftTeams-image (5)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/5cfd5ce4-6001-43ca-8cc0-27834405dfc9)
+
+### Sell Item Page Sketch
+![MicrosoftTeams-image (6)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
+
+### Detailed Item View Page Sketch
+![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
+
+### Cart Page Sketch
+![MicrosoftTeams-image (9)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3afc95c7-4a6b-4900-bedd-57f11ab19a5d)
+
+### Checkout Page Sketch
+![MicrosoftTeams-image (10)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3301d843-0a8c-4672-a50b-4a6155dcd63c)
+
