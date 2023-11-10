@@ -3,7 +3,7 @@
 ## Minimum Viable Product
 
 - Here is the link to our deployed Minimum Viable Product for Sprint 1: [Heroku Link](https://vast-basin-96640-5beb05baa773.herokuapp.com/)
-- Test login information is as follows: Username: mainuser, Password: password
+- Test login information is as follows: **Username:** mainuser, **Password:** password
 - Code coverage: [Coverage Report](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html)
 
 *Description of the MVP*:
