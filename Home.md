@@ -8,7 +8,8 @@ Welcome to our project's wiki! Here you'll find detailed documentation, updates,
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
 - [SPRINT1Summary](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/SPRINT1Summary)
 - [MeetingMinutes](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/MeetingMinutes)
-- [Home Page Tabs](#home-page-tabs)
+- [Project Summary](#Project-Summary)
+- [Application Structure](#Application-Structure)
 
 ---
 
