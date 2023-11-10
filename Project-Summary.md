@@ -1,28 +1,43 @@
-#**Project Summary**
+# **Project Summary**
 
+## Introduction
+Welcome to our project, aimed at developing a robust online marketplace that competes with Craigslist and eBay. Our vision is to blend the user-friendly interface and business model of eBay with new, innovative features.
 
-The broad goal of this project is to create a Craigslist and Ebay Competitor. We are envisioning a UI and business model like that of EBay in the way that the sellers can post customizable listings with relative ease while the buyers are able to buy items confident they will receive what they desire or get their money back.  
+## Goals and Features
 
-To reach these goals, we will implement features that focus on company-user interaction for the buyers by setting up a comprehensive FAQ page and place for buyers to report problems. For the sellers, we will create secure transactions that make sure the sellers are paid.  
+### For Buyers
+- **User Interface**: Easy-to-navigate UI for hassle-free shopping.
+- **Security and Trust**: Ensuring buyer confidence through a reliable transaction system.
+- **Customer Support**: Comprehensive FAQ and reporting system for any issues.
 
-The basic functionality and flow of the Website will be as follows. On the home page, the user will be able to select whether they’d like to buy or sell an item. If they are selling, they will have the ability to create a listing with an image, description, price, and other tags. If they are buying, they will be able to search for the items they’d like to buy with different filters. A user will be able to browse listings without logging in but will need to login to sell or buy. 
+### For Sellers
+- **Ease of Listing**: Simple process for posting customizable listings.
+- **Secure Transactions**: Ensuring sellers receive their payments reliably.
 
-The website will make the customer money in a few, key ways: advertising, commission on all sales, and preferred sellers. We plan to create advertising slots we can sell, take a certain percentage of all sales, and allow sellers to pay an extra fee to have their listings show up in preferred spots when buyers are searching. 
+## Website Functionality and Flow
+- **Home Page**: Users can choose to buy or sell items. 
+- **Selling Process**: Options to create a listing with image, description, price, and tags.
+- **Buying Process**: Search for items using various filters.
+- **User Accounts**: Browsing without logging in is possible, but account creation is required for buying or selling.
 
-#**Lo-Fi Diagrams**
+## Revenue Model
+- **Advertising**: Selling advertising spaces.
+- **Commission**: Taking a percentage from each sale.
+- **Preferred Sellers Program**: Extra fee for sellers for prominent listing placements.
 
+# **Lo-Fi Diagrams**
 
-![MicrosoftTeams-image (4)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/71de154b-aa78-4ef6-9270-f0e7b25d9b1e)
+## Home Page
+Here's how our home page will look like:
+![Home Page](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/71de154b-aa78-4ef6-9270-f0e7b25d9b1e)
 
-![MicrosoftTeams-image (5)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/5cfd5ce4-6001-43ca-8cc0-27834405dfc9)
+## Buying Process
+Visual representation of the buying process:
+![Buying Process](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/5cfd5ce4-6001-43ca-8cc0-27834405dfc9)
 
-![MicrosoftTeams-image (6)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
+## Selling Process
+Here's a sneak peek into the selling process:
+![Selling Process](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
 
-![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
-
-![MicrosoftTeams-image (9)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3afc95c7-4a6b-4900-bedd-57f11ab19a5d)
-
-![MicrosoftTeams-image (10)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3301d843-0a8c-4672-a50b-4a6155dcd63c)
-
-
+(Include other images here with appropriate descriptions)
 
