@@ -1,6 +1,6 @@
 # Project Wiki Home
 
-Welcome to our project's wiki! Here you'll find detailed documentation, updates, and insights into our development process for creating a robust online marketplace.
+Welcome to our Deal Dock's wiki! Here you'll find detailed documentation and updates into our development process for creating a robust online marketplace.
 
 ---
 
