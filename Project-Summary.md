@@ -39,5 +39,4 @@ Visual representation of the buying process:
 Here's a sneak peek into the selling process:
 ![Selling Process](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
 
-(Include other images here with appropriate descriptions)
 
