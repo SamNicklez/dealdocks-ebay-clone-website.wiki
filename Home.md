@@ -6,7 +6,7 @@ Welcome to our project's wiki! Here you'll find detailed documentation, updates,
 
 ## Navigation
 
-- [SPRINT1 Summary](#sprint1-summary)
+- [SPRINT1 Summary](#SPRINT1Summary)
 - [Minimum Viable Product (MVP)](#minimum-viable-product-mvp)
 - [Other Sections](#other-sections)
 - [Other Page](MeetingMinutes)
