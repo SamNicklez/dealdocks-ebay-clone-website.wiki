@@ -13,12 +13,9 @@
 
 ## UI/Storyboard Sketches
 
-![UI Sketch](link-to-ui-sketch-image)
 ![Storyboard Sketch](link-to-storyboard-sketch-image)
-
-*Description of UI and storyboard sketches*:
+*Description of UI*:
 - Provide details about the UI sketches and storyboards, explaining how they represent the user interface and user experience of your MVP.
-
 ---
 
 ## Summary of Iteration
