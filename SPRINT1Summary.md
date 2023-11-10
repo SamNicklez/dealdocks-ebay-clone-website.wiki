@@ -6,8 +6,19 @@
 - Test login information is as follows: **Username:** mainuser, **Password:** password
 - Code coverage: [Coverage Report](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html)
 
-*Description*:
--
+#### Description
+Within this sprint, we successfully implemented essential features for navigation, user access, content visibility, and more (as detailed in our [Summary of Iteration](#summary-of-iteration)). While some features remain in development, such as the dedicated pages for selling items, we believe we have a solid foundation going into Sprint2.
+
+# Sprint 1 Summary Navigation
+
+- [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [Minimum Viable Product (MVP)](#minimum-viable-product)
+- [UI/Storyboard Sketches](#uistoryboard-sketches)
+- [Summary of Iteration](#summary-of-iteration)
+  - [Completed Features](#completion-of-selected-features)
+  - [Non-completed Features](#non-completed-features-for-sprint1)
+  - [Problems or Issues Encountered](#problems-or-issues-encountered)
+  - [Actions for Future Mitigation](#actions-for-future-mitigation)
 
 ---
 
