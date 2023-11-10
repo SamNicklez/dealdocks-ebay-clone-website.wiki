@@ -44,11 +44,12 @@ Within this sprint, we successfully implemented essential features for navigatio
 - **Unix line separator error**: Error between our windows environment and WSL that would change the line separator values depending on the machine which lead to all the files being changed every time we committed code. Since we didn't want this it took extra effort to revert the changes and make sure everyone is using the correct line separator in settings (both GitHub and RubyMine)
 - **User stories**: We did not know how specific the user stories should be written so it took extra time to discuss what stories to pick and write down
 - **Planning Meetings**: Getting a consistent meeting time to plan was difficult, and when we did meet the agenda was fairly flexible so sometimes key issues did not get resolved
+- **Did not finish all features we wanted**: We underestimated how long it would take to get the scaffolding (MVC architecture) set up and working so there are a couple of user stories that are still in development and didn't get fully finished by the sprint deadline.
 
 ### Actions for Future Mitigation
 
 - **Make sure every single developers environment is the same**: By doublechecking line separators, ruby version, gem versions, etc, we can mitigate any future issues that are related to the environment so we have more time to focus on testing and coding
-- **Schedule a consistent meeting time with a strict agenda**: Fill in Description of the action for improvement.
+- **Schedule a consistent meeting time with a strict agenda**: In the future we will have more detailed topics to discuss so that our meetings are more productive when we do meet. We also figured out a consistent time to meet 3 times a week so that we are communicating more
 
 ## UI/Storyboard Sketches
 
