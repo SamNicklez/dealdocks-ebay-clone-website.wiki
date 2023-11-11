@@ -5,6 +5,7 @@
 - Here is the link to our deployed Minimum Viable Product for Sprint 1: [Heroku Link](https://vast-basin-96640-5beb05baa773.herokuapp.com/)
 - Test login information is as follows: **Username:** mainuser, **Password:** password
 - Code coverage: [Coverage Report](https://htmlpreview.github.io/?https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
+- Link to raw html coverage [Here](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 
 #### Description
 Within this sprint, we successfully implemented essential features for navigation, user access, content visibility, and more (as detailed in our [Summary of Iteration](#summary-of-iteration)). While some features remain in development, such as the dedicated pages for selling items, we believe we have a solid foundation going into Sprint2.
