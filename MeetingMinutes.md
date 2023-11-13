@@ -18,6 +18,7 @@
 ### [&#x200B;](#)Agenda:
 1. Assign user stories for sprint #2
 2. Discuss scope of sprint 2
+3. Make new user stories for edge cases we hadn't previously considered
 ---
 
 ## [&#x200B;](#)Action Items:
