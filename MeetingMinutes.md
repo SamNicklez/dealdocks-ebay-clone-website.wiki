@@ -22,6 +22,7 @@
 
 ## [&#x200B;](#)Action Items:
 1. Complete assigned user stories
+2. Need 3rd party oauth, search page (CSS), sign up page, check out page, edit profile page, sell item page
 
 ---
 
