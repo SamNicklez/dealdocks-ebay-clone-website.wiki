@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
 - [11-6-2023 In person meeting](#11-6-2023-in-person-meeting)
 - [11/2/2023 In person meeting](#11-2-2023-in-person-meeting)
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
@@ -7,6 +8,55 @@
 ---
 
 # [&#x200B;](#)Minutes:
+
+# 11-13-2023 In person meeting
+## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+### [&#x200B;](#)Absent:
+- None
+
+### [&#x200B;](#)Agenda:
+1. Assign user stories for sprint #2
+2. Discuss scope of sprint 2
+---
+
+## [&#x200B;](#)Action Items:
+1. Complete assigned user stories
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
+
+# 11-2-2023 In person meeting
+## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
+
+### [&#x200B;](#)Absent:
+- Cole Arduser, Reason unknown
+
+### [&#x200B;](#)Agenda:
+1. Make user stories
+2. Assign user story to sprints
+3. Finalize wiki
+4. Finalize Lo-Fi
+---
+
+### [&#x200B;](#)1. Make user stories
+- **Discussion:**
+  - Brainstormed and converted our current features into user stories
+- **Actions/Decisions:**
+  - Go over points system tomorrow
+  - Assign tasks to sprints tomorrow
+
+### [&#x200B;](#)2. Finalize Lo-Fi
+- **Discussion:**
+  - Created and improved on Lo-Fi diagrams
+
+## [&#x200B;](#)Action Items:
+1. Assign points tomorrow @ 10AM
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
 
 # 11-6-2023 In person meeting
 ## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
