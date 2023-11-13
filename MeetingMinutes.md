@@ -1,14 +1,14 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
-- [11/6/2023 In person meeting](#11/6/2023-In-person-meeting)
-- [11/2/2023 In person meeting](#11/2/2023-In-person-meeting)
-- [10/31/2023 In person meeting](#10/31/2023-In-person-meeting)
+- [11-6-2023 In person meeting](#11-6-2023-in-person-meeting)
+- [11/2/2023 In person meeting](#11-2-2023-in-person-meeting)
+- [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
 
 ---
 
 # [&#x200B;](#)Minutes:
 
-# 11/6/2023 In person meeting
+# 11-6-2023 In person meeting
 ## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
 
 ### [&#x200B;](#)Absent:
@@ -26,7 +26,7 @@
 
 **Minutes Prepared By:** Sam Nicklaus
 
-# 11/2/2023 In person meeting
+# 11-2-2023 In person meeting
 ## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
 ### [&#x200B;](#)Absent:
@@ -57,7 +57,7 @@
 
 **Minutes Prepared By:** Sam Nicklaus
 
-# 10/31/2023 In person meeting
+# 10-31-2023 In person meeting
 ## [&#x200B;](#)Attended by Cole Arduser, Luke Farmer, Sam Loecke, and Sam Nicklaus
 
 ### [&#x200B;](#)Absent:
