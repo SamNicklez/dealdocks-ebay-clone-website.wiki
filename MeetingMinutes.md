@@ -1,8 +1,8 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
-- [11/6/2023 In person meeting](#11/6/2023-in-person-meeting)
-- [11/2/2023 In person meeting](#11/2/2023-in-person-meeting)
-- [10/31/2023 In person meeting](#10/31/2023-in-person-meeting)
+- [11/6/2023 In person meeting](#11/6/2023-In-person-meeting)
+- [11/2/2023 In person meeting](#11/2/2023-In-person-meeting)
+- [10/31/2023 In person meeting](#10/31/2023-In-person-meeting)
 
 ---
 
