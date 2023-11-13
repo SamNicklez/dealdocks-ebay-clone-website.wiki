@@ -1,8 +1,8 @@
 # Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
-- [11/6/2023 In person meeting](#1162023-in-person-meeting)
-- [11/2/2023 In person meeting](#1122023-in-person-meeting)
-- [10/31/2023 In person meeting](#10312023-in-person-meeting)
+- [11/6/2023 In person meeting](#11/6/2023-in-person-meeting)
+- [11/2/2023 In person meeting](#11/2/2023-in-person-meeting)
+- [10/31/2023 In person meeting](#10/31/2023-in-person-meeting)
 
 ---
 
@@ -64,10 +64,10 @@
 - None
 
 ### Agenda:
-1. Discussing Project Features and start working through writing user stories for features in Connextra-syle	
+1. Discussing Project Features and start working through writing user stories for features in Connextra-syle
 2. Discuss Lo-Fi UI diagrams
-3. Reach consensus on project concept and submit a short summary as a wiki	
-4. Make sure everyone has Pivotal Tracker	
+3. Reach consensus on project concept and submit a short summary as a wiki
+4. Make sure everyone has Pivotal Tracker
 5. Need to make sure Ad and Dr. Johnson have observer access to Tracker account
 
 ---
