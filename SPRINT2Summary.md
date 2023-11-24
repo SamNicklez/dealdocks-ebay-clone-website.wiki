@@ -41,7 +41,7 @@ Within this sprint, we successfully implemented the features to make the app fun
 - **View Purchase History** - A user can press 'My Purchases' and view their purchases
 
 ### Non-completed Features for Sprint2
--**All Planned Stories Were Completed**
+- **All Planned Stories Were Completed**
 
 ### Problems or Issues Encountered
 - **OAuth Change Creating Testing Difficulties** - Adding the OAuth caused all of the login tests to fail, so we had to go take a look at how those tests were written and rework them. 
