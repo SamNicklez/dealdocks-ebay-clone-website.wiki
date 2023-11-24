@@ -8,7 +8,7 @@
 - Link to raw html coverage [Here](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 
 #### Description
-
+Within this sprint, we successfully implemented the features to make the app functional for users to be able to purchase, sell, and bookmark items and added OAuth secure Google login. We reformatted some of the CSS and Views for a better-looking UI. Looking forward to Sprint 3, we will try to continue to build value for our customer and future users with features like reviews and advertisement slots.
 
 # Sprint 1 Summary Navigation
 
