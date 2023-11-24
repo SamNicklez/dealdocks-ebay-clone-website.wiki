@@ -10,13 +10,13 @@
 #### Description
 Within this sprint, we successfully implemented the features to make the app functional for users to be able to purchase, sell, and bookmark items and added OAuth secure Google login. We reformatted some of the CSS and Views for a better-looking UI. Looking forward to Sprint 3, we will try to continue to build value for our customer and future users with features like reviews and advertisement slots.
 
-# Sprint 1 Summary Navigation
+# Sprint 2 Summary Navigation
 
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
 - [Minimum Viable Product (MVP)](#minimum-viable-product)
 - [Summary of Iteration](#summary-of-iteration)
   - [Completed Features](#completion-of-selected-features)
-  - [Non-completed Features](#non-completed-features-for-sprint1)
+  - [Non-completed Features](#non-completed-features-for-sprint2)
   - [Problems or Issues Encountered](#problems-or-issues-encountered)
   - [Actions for Future Mitigation](#actions-for-future-mitigation)
 - [UI/Storyboard Sketches](#uistoryboard-sketches)
@@ -26,7 +26,7 @@ Within this sprint, we successfully implemented the features to make the app fun
 ### Completion of Selected Features
 
 
-### Non-completed Features for Sprint1
+### Non-completed Features for Sprint2
 
 
 ### Problems or Issues Encountered
