@@ -25,20 +25,9 @@
 
 ### Completion of Selected Features
 
-- **Access and navigate the platform** - Users can navigate through the various sections and features of the platform.
-- **User Profile Access** - Users can access and view their profile information.
-- **Persistent Navigation Bar** - A navigation bar is present consistently across different pages for easy access to various sections.
-- **View the Home Screen** - Users are able to view the main dashboard or home screen upon login.
-- **View an Item Page** - Users can view details of individual items on their own dedicated pages.
-- **Login Access** - Users can log in to the platform.
-- **User Profile Screen** - A detailed user profile screen is available to view profile details.
-- **View Item Title** - Titles of items are visible and provide a brief description of the items.
-- **Suggested Items Visible** - Users can see suggestions for items, potentially based on their preferences or browsing history.
 
 ### Non-completed Features for Sprint1
-- **Sell an Item Page** - Sellers have a dedicated page to list items they wish to sell.
-- **Sell Items** - Functionality for users to sell their items is implemented and operational.
-- **Selling an Item Page** - Sellers can manage their sales through a specialized page for selling items.
+
 
 ### Problems or Issues Encountered
 
