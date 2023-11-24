@@ -2,10 +2,10 @@
 
 ## Minimum Viable Product
 
-- Here is the link to our deployed Minimum Viable Product for Sprint 2: [Heroku Link]()
+- Here is the link to our deployed Minimum Viable Product for Sprint 2: [Heroku Link](https://blooming-beach-46432-ee307a4f0e0a.herokuapp.com/)
 
-- Code coverage: 
-- Link to raw html coverage
+- Code coverage: [Coverage Report](https://htmlpreview.github.io/?https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
+- Link to raw html coverage [Here](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 
 #### Description
 
