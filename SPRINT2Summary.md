@@ -3,7 +3,7 @@
 ## Minimum Viable Product
 
 - Here is the link to our deployed Minimum Viable Product for Sprint 2: [Heroku Link](https://blooming-beach-46432-ee307a4f0e0a.herokuapp.com/)
-- MVP Usage Tips: You can login with your google account and list items for sale and purchase items. Before purchasing items, you will need to add an address and payment method. 
+- MVP Usage Tips: You can login with your google account and list items for sale and purchase items. Before purchasing items, you will need to add an address and payment method. You can then click on "My Purchases" on the profile page to see what've you've purchased. 
 - Code coverage: [Coverage Report](https://htmlpreview.github.io/?https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 - Link to raw html coverage [Here](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 
