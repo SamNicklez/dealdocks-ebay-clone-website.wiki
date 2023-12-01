@@ -33,8 +33,6 @@
 
 ---
 
-# [&#x200B;](#)Minutes:
-
 # 11-13-2023 In person meeting
 [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
 
