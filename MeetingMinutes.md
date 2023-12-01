@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [10/31/2023 In person meeting](#12-1-2023-in-person-meeting)
 - [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
 - [11-6-2023 In person meeting](#11-6-2023-in-person-meeting)
 - [11/2/2023 In person meeting](#11-2-2023-in-person-meeting)
@@ -10,18 +11,18 @@
 # [&#x200B;](#)Minutes:
 
 # 11-13-2023 In person meeting
-## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
 
-### [&#x200B;](#)Absent:
+[&#x200B;](#)Absent:
 - None
 
-### [&#x200B;](#)Agenda:
+[&#x200B;](#)Agenda:
 1. Assign user stories for sprint #2
 2. Discuss scope of sprint 2
 3. Make new user stories for edge cases we hadn't previously considered
 ---
 
-## [&#x200B;](#)Action Items:
+[&#x200B;](#)Action Items:
 1. Complete assigned user stories
 2. Need 3rd party oauth, search page (CSS), sign up page, check out page, edit profile page, sell item page
 
@@ -30,30 +31,30 @@
 **Minutes Prepared By:** Sam Nicklaus
 
 # 11-2-2023 In person meeting
-## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
-### [&#x200B;](#)Absent:
+[&#x200B;](#)Absent:
 - Cole Arduser, Reason unknown
 
-### [&#x200B;](#)Agenda:
+[&#x200B;](#)Agenda:
 1. Make user stories
 2. Assign user story to sprints
 3. Finalize wiki
 4. Finalize Lo-Fi
 ---
 
-### [&#x200B;](#)1. Make user stories
+[&#x200B;](#)1. Make user stories
 - **Discussion:**
   - Brainstormed and converted our current features into user stories
 - **Actions/Decisions:**
   - Go over points system tomorrow
   - Assign tasks to sprints tomorrow
 
-### [&#x200B;](#)2. Finalize Lo-Fi
+[&#x200B;](#)2. Finalize Lo-Fi
 - **Discussion:**
   - Created and improved on Lo-Fi diagrams
 
-## [&#x200B;](#)Action Items:
+[&#x200B;](#)Action Items:
 1. Assign points tomorrow @ 10AM
 
 ---
@@ -61,17 +62,17 @@
 **Minutes Prepared By:** Sam Nicklaus
 
 # 11-6-2023 In person meeting
-## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
 
-### [&#x200B;](#)Absent:
+[&#x200B;](#)Absent:
 - None
 
-### [&#x200B;](#)Agenda:
+[&#x200B;](#)Agenda:
 1. Assign user stories for sprint #1
 2. Set up environments so they are consistent across developers
 ---
 
-## [&#x200B;](#)Action Items:
+[&#x200B;](#)Action Items:
 1. Complete assigned user stories
 
 ---
@@ -79,30 +80,30 @@
 **Minutes Prepared By:** Sam Nicklaus
 
 # 11-2-2023 In person meeting
-## [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, and Sam Nicklaus
 
-### [&#x200B;](#)Absent:
+[&#x200B;](#)Absent:
 - Cole Arduser, Reason unknown
 
-### [&#x200B;](#)Agenda:
+[&#x200B;](#)Agenda:
 1. Make user stories
 2. Assign user story to sprints
 3. Finalize wiki
 4. Finalize Lo-Fi
 ---
 
-### [&#x200B;](#)1. Make user stories
+[&#x200B;](#)1. Make user stories
 - **Discussion:**
   - Brainstormed and converted our current features into user stories
 - **Actions/Decisions:**
   - Go over points system tomorrow
   - Assign tasks to sprints tomorrow
 
-### [&#x200B;](#)2. Finalize Lo-Fi
+[&#x200B;](#)2. Finalize Lo-Fi
 - **Discussion:**
   - Created and improved on Lo-Fi diagrams
 
-## [&#x200B;](#)Action Items:
+[&#x200B;](#)Action Items:
 1. Assign points tomorrow @ 10AM
 
 ---
@@ -110,12 +111,12 @@
 **Minutes Prepared By:** Sam Nicklaus
 
 # 10-31-2023 In person meeting
-## [&#x200B;](#)Attended by Cole Arduser, Luke Farmer, Sam Loecke, and Sam Nicklaus
+[&#x200B;](#)Attended by Cole Arduser, Luke Farmer, Sam Loecke, and Sam Nicklaus
 
-### [&#x200B;](#)Absent:
+[&#x200B;](#)Absent:
 - None
 
-### [&#x200B;](#)Agenda:
+[&#x200B;](#)Agenda:
 1. Discussing Project Features and start working through writing user stories for features in Connextra-syle
 2. Discuss Lo-Fi UI diagrams
 3. Reach consensus on project concept and submit a short summary as a wiki
@@ -124,9 +125,9 @@
 
 ---
 
-## [&#x200B;](#)Minutes:
+[&#x200B;](#)Minutes:
 
-### [&#x200B;](#)1. Discussing Project Features and start working through writing user stories for features
+[&#x200B;](#)1. Discussing Project Features and start working through writing user stories for features
 - **Discussion:**
   - Reviewed different avenues for building our marketplace application
 - **Actions/Decisions:**
@@ -134,21 +135,21 @@
   - Implement big features such as: bidding, bookmarking items, etc
   - Complete list of features discussed posted in Teams
 
-### [&#x200B;](#)2. Discuss Lo-Fi UI diagrams
+[&#x200B;](#)2. Discuss Lo-Fi UI diagrams
 - **Discussion:**
   - Categorized UI diagrams into categories for completion at a later date
 - **Actions/Decisions:**
   - Categorized into Login screen, Home screen, Selling an item, searching for an item, shipping, user support, categories page?
   - Start working on wireframe diagrams (Sam L)
 
-### [&#x200B;](#)3. Discussed Roles In the Team
+[&#x200B;](#)3. Discussed Roles In the Team
   - Cole Arduser - SCRUM Master
   - Luke Farmer - Product Owner
   - Sam Nicklaus - Software Developer
   - Sam Loecke - Software Developer
 ---
 
-### [&#x200B;](#)Action Items:
+[&#x200B;](#)Action Items:
 1. Need to design database to hold customer information (Sam N & Cole A)
 2. Need to translate features into storyboards (Luke F & Sam N)
 3. Talk to ad about features and additional recommendations (Sam N & Cole A)
