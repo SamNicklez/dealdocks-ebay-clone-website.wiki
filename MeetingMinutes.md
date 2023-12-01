@@ -1,10 +1,35 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
-- [10/31/2023 In person meeting](#12-1-2023-in-person-meeting)
+- [12/1/2023 In person meeting](#12-1-2023-in-person-meeting)
 - [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
 - [11-6-2023 In person meeting](#11-6-2023-in-person-meeting)
 - [11/2/2023 In person meeting](#11-2-2023-in-person-meeting)
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
+
+# [&#x200B;](#)Minutes:
+
+# 12-1-2023 In person meeting
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+[&#x200B;](#)Absent:
+- None
+
+[&#x200B;](#)Agenda:
+1. Assign user stories for sprint #3
+2. Discuss how presentation is going to be structured
+3. Discuss current testing coverage
+4. Decide direction on UI/UX design
+5. Add additional stories based on Ad's feedback
+---
+
+[&#x200B;](#)Action Items:
+1. Complete assigned user stories
+2. Add additional tests to the users controller
+3. Add FAQ page
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
 
 ---
 
