@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [12-4-2023 In person meeting](#12-4-2023-in-person-meeting)
 - [12-1-2023 In person meeting](#12-1-2023-in-person-meeting)
 - [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
 - [11-6-2023 In person meeting](#11-6-2023-in-person-meeting)
@@ -7,6 +8,29 @@
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
 
 # [&#x200B;](#)Minutes:
+
+# 12-1-2023 In person meeting
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+[&#x200B;](#)Absent:
+- None
+
+[&#x200B;](#)Agenda:
+1. Discuss progress on current sprint
+2. Reallocate user stories if needed
+3. Review Customers comments on mid-way sprint review
+---
+
+[&#x200B;](#)Action Items:
+1. Talk to customer on Wednesday about current MVP
+2. Add additional items to the database so website looks fleshed out
+3. Finish overall polish of MVP thorough CSS and haml
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
+
+---
 
 # 12-1-2023 In person meeting
 [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
