@@ -9,7 +9,7 @@
 
 # [&#x200B;](#)Minutes:
 
-# 12-1-2023 In person meeting
+# 12-4-2023 In person meeting
 [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
 
 [&#x200B;](#)Absent:
