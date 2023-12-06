@@ -1,6 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
-- [12-6-2023 In Person meeting with Adnane](# 12-6-2023 Project Owner Meeting with Adnane)
+- [12-6-2023 In Person meeting with Adnane](#12-6-2023 Project Owner Meeting with Adnane)
 - [12-4-2023 In person meeting](#12-4-2023-in-person-meeting)
 - [12-1-2023 In person meeting](#12-1-2023-in-person-meeting)
 - [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
