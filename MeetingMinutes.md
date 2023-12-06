@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [12-6-2023 In Person meeting with Adnane] (# 12-6-2023 Project Owner Meeting with Adnane)
 - [12-4-2023 In person meeting](#12-4-2023-in-person-meeting)
 - [12-1-2023 In person meeting](#12-1-2023-in-person-meeting)
 - [11-13-2023 In person meeting](#11-13-2023-in-person-meeting)
@@ -8,6 +9,24 @@
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
 
 # [&#x200B;](#)Minutes:
+
+# 12-6-2023 Project Owner Meeting with Adnane
+[&#x200B;](#)Attended by Luke Farmer
+
+[&#x200B;](#)Agenda:
+1. Discuss progress on the current sprint
+2. Look through current product and ask for input
+
+---
+
+[&#x200B;](#)Action Items:
+1. Change Sell Item to have NA options for some of the item inputs like weight for digital items
+2. Only show items that aren't purchased 
+3. Confirmation that we're on the right track
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
 
 # 12-4-2023 In person meeting
 [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
