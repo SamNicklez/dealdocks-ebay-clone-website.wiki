@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [12-9-2023 In person meeting](#12-9-2023-Final-Meeting)
 - [12-6-2023 In Person meeting with Adnane](#12-6-2023-Project-Owner-Meeting-with-Adnane)
 - [12-4-2023 In person meeting](#12-4-2023-in-person-meeting)
 - [12-1-2023 In person meeting](#12-1-2023-in-person-meeting)
@@ -9,6 +10,25 @@
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
 
 # [&#x200B;](#)Minutes:
+
+# 12-9-2023 Final Meeting
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+[&#x200B;](#)Agenda:
+1. Finish all outstanding tasks on pivotal tracker
+2. Finish up any edge case testing for final web design
+3. Incorporate the customers feedback into the final design of the website
+
+---
+
+[&#x200B;](#)Action Items:
+1. Change Sell Item to have NA options for some of the item inputs like weight for digital items
+2. Only show items that aren't purchased 
+3. Finish edge case controller testing, user acceptance test final product
+
+---
+
+**Minutes Prepared By:** Sam Nicklaus
 
 # 12-6-2023 Project Owner Meeting with Adnane
 [&#x200B;](#)Attended by Luke Farmer
