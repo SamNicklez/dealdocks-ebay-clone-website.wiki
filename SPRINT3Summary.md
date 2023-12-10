@@ -38,25 +38,35 @@ Within this sprint, we successfully focused on polishing our application visuall
 - **Testing difficulties with change of UI and controller functions** - Overhauling the UI 
 - **Scheduling due to other finals** - With everyone also having projects and tests, it wasn't as easy to set up meeting times. Because of that, we all had to work individually more and make sure to use teams. 
 
-## UI/Storyboard Sketches
+## UI/Storyboard Sketches VS Final Product
 
 ### Home Screen Sketch
 ![MicrosoftTeams-image (4)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/71de154b-aa78-4ef6-9270-f0e7b25d9b1e)
+### Home Screen Final
+<img width="960" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/81708973/19e9895b-9100-436c-8af9-9f5440574f5b">
 
 ### User Profile Page Sketch
 ![MicrosoftTeams-image (5)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/5cfd5ce4-6001-43ca-8cc0-27834405dfc9)
+### User Profile Page Final
+<img width="960" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/81708973/b87c6fc5-81f1-49f0-8548-473c4e1f178c">
 
 ### Sell Item Page Sketch
 ![MicrosoftTeams-image (6)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/6fd898b0-1355-413c-8297-9b7133f5a533)
+### Sell Item Page Final
+<img width="959" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/81708973/3b6b4cf2-0d53-432e-be6e-5fe68ad6f379">
 
 ### Detailed Item View Page Sketch
 ![MicrosoftTeams-image (7)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec47e771-010d-4648-b640-8f779bd9e970)
+### Detailed Item View Page Final
+<img width="960" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/81708973/c307a9aa-537f-40db-9746-92cf6d944447">
 
 ### Cart Page Sketch
 ![MicrosoftTeams-image (9)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3afc95c7-4a6b-4900-bedd-57f11ab19a5d)
 
 ### Checkout Page Sketch
 ![MicrosoftTeams-image (10)](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/3301d843-0a8c-4672-a50b-4a6155dcd63c)
+### Checkout Page Final
+<img width="960" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/81708973/86e3b24a-5cb4-4f76-82a0-4c7fae803037">
 
 
 
