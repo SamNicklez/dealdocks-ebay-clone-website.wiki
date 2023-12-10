@@ -2,7 +2,7 @@
 
 ## Final Product
 
-- Here is the link to our deployed Final Product for Sprint 3: [Heroku Link](INSERT LINK HERE)
+- Here is the link to our deployed Final Product for Sprint 3: [Heroku Link](https://arcane-cove-64648-0b1ea4948e0d.herokuapp.com/)
 - Usage Tips: You can login with your google account and list items for sale and purchase items. Before purchasing items, you will need to add an address and payment method. You can then click on "My Purchases" on the profile page to see what've you've purchased. 
 - Code coverage: [Coverage Report](https://htmlpreview.github.io/?https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
 - Link to raw html coverage [Here](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/blob/main/coverage/index.html#_AllFiles)
