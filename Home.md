@@ -8,6 +8,7 @@ Welcome to our Deal Dock's wiki! Here you'll find detailed documentation and upd
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
 - [SPRINT1Summary](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/SPRINT1Summary)
 - [SPRINT2Summary](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/SPRINT2Summary)
+- [SPRINT3Summary](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/SPRINT3Summary)
 - [MeetingMinutes](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki/MeetingMinutes)
 - [Project Summary](#Project-Summary)
 - [Application Structure](#Application-Structure)
