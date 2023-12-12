@@ -46,6 +46,7 @@ To list an item, you have to put a title, price, and image. You also have the op
 
 <img width="971" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/aa6453ed-69a5-4f90-a831-97396dc6cb9e">
 ### Input Item Images 
+
 <img width="593" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/479f8028-0f49-48fb-a2f7-47fa79c2852e">
 
 
