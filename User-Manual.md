@@ -8,11 +8,8 @@ This application is a marketplace platform where users can list items for sale, 
 
 ### User Registration and Login
 
-Users can register and log in to the application. If a user isn't logged in, they will see this page. 
+Users can register and log in to the application. If a user isn't logged in, they will see the page below. To log in, simply press "Login" in the top right, log in with Google, and then the user will be logged in.  
 <img width="949" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/212fe937-e1c1-4210-8771-56018133ce89">
-
-
-
 
 ### HomeScreen
 
@@ -40,7 +37,7 @@ Users can purchase items from the item page. They will be redirected to the chec
 
 ## Codebase
 
-The codebase is written in Ruby on Rails and uses a PostgreSQL database. The front-end is written in HAML and CSS. The application follows the MVC (Model-View-Controller) design pattern.
+The codebase is written in Ruby on Rails and uses a PostgreSQL database. The front end is written in HAML and CSS. The application follows the MVC (Model-View-Controller) design pattern.
 
 ## Getting Started
 
