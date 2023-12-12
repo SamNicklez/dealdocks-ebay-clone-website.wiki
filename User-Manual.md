@@ -29,6 +29,9 @@ Users can view details about an item by clicking on the item link from the searc
 
 Users can view and edit their profile information, including their addresses and payment methods. They can also view their items for sale, purchases, and bookmarks.
 
+<img width="646" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/874ebbdb-6ff5-440a-90e0-cbe65aff5836">
+
+
 ### Edit Profile Screen
 
 Users can add and delete addresses and payment methods from the edit profile screen. They can also view their purchases and the addresses associated with them.
