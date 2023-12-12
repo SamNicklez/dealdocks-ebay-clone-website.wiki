@@ -36,6 +36,12 @@ Users can view and edit their profile information, including their addresses and
 
 Users can add and delete addresses and payment methods from the edit profile screen. They can also view their purchases and the addresses associated with them.
 
+## Adding Addresses and Payment Methods
+<img width="639" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/b80c38ae-4ef0-4969-ba62-6fe34c285861">
+## Deleting Addresses and Payment Methods
+<img width="638" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e6d54527-5c9e-46d4-8007-18bc0bdbcc2c">
+
+
 ### Bookmarking
 
 Users can bookmark items from the item page. They can view their bookmarks from the profile screen and remove bookmarks from there as well.
