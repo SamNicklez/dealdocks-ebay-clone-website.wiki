@@ -38,6 +38,7 @@ Users can add and delete addresses and payment methods from the edit profile scr
 
 ### Adding Addresses and Payment Methods
 <img width="639" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/b80c38ae-4ef0-4969-ba62-6fe34c285861">
+
 ### Deleting Addresses and Payment Methods
 <img width="638" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e6d54527-5c9e-46d4-8007-18bc0bdbcc2c">
 
