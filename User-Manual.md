@@ -1,0 +1,53 @@
+# User Manual
+
+## Overview
+
+This application is a marketplace platform where users can list items for sale, search for items, and purchase them. Users can also bookmark items, view their profile, and edit their profile information.
+
+## Features
+
+### User Registration and Login
+
+Users can register and log in to the application. The user model is defined in the [User](file:///c%3A/Users/lukef/SELT_REPOS/SELT_Final_Project/.gitignore#111%2C3-111%2C3) class.
+
+### Home Screen
+
+The home screen displays suggested items for the user. If the user has bookmarked items, these will be displayed. If there are less than 4 bookmarked items, other items will be displayed to fill up the space.
+
+### Item Page
+
+Users can view details about an item by clicking on the item link from the search page or home screen. The item page displays the item's details and allows users to purchase the item if it has not been purchased yet.
+
+### Profile Screen
+
+Users can view and edit their profile information, including their addresses and payment methods. They can also view their items for sale, purchases, and bookmarks.
+
+### Edit Profile Screen
+
+Users can add and delete addresses and payment methods from the edit profile screen. They can also view their purchases and the addresses associated with them.
+
+### Bookmarking
+
+Users can bookmark items from the item page. They can view their bookmarks from the profile screen and remove bookmarks from there as well.
+
+### Checkout Page
+
+Users can purchase items from the item page. They will be redirected to the checkout page where they can select a payment method and address for the purchase.
+
+## Codebase
+
+The codebase is written in Ruby on Rails and uses a PostgreSQL database. The front-end is written in HAML and CSS. The application follows the MVC (Model-View-Controller) design pattern.
+
+## Getting Started
+
+To get started with the application, clone the repository and install the required gems using Bundler:
+
+The application will be available at `http://localhost:3000`.
+
+## Contributing
+
+Contributions are welcome. Please fork the repository and create a pull request with your changes.
+
+## License
+
+This project is licensed under the MIT License.
