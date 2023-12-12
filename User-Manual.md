@@ -21,6 +21,10 @@ The home screen displays suggested items for the user. If the user has bookmarke
 The Navigation Bar has a Deal Docks button that will take you to the home page, a search bar where you can search for items, a "Sell Item" button that takes you to list an item, a "Profile" button that takes you to the profile page, and a "Logout" button to sign out. 
 ![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/7fbfa39f-7de0-4f21-941d-0d75ed133b1f)
 
+## Search Page
+The search page is the landing page when the search bar is used. Below is an image of the result for searching for "Teddy". You can show filters to filter the result based on category, price, bookmarked by you, and seller name.
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/162617f2-a7be-492a-9622-4899db25a42c)
+
 
 ## Item Page
 
