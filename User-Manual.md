@@ -14,6 +14,8 @@ Users can register and log in to the application. If a user isn't logged in, the
 ## HomeScreen
 
 The home screen displays suggested items for the user. If the user has bookmarked items, these will be displayed. If there are less than 4 bookmarked items, other items will be displayed to fill up the space.
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/1fb22ab4-404d-44b9-bbe9-3ab310c1f3e9)
+
 
 ## Item Page
 
