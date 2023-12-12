@@ -45,7 +45,8 @@ To list an item, you have to put a title, price, and image. You also have the op
 
 ![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/46d58fb2-6065-4d23-b245-05205f2c6c15)
 
-![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/aa6453ed-69a5-4f90-a831-97396dc6cb9e)
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e48e9533-fc8d-4d45-a726-dc3f14da6f86)
+
 
 
 ### Input Item Images 
