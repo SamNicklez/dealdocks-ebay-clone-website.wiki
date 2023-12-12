@@ -58,6 +58,8 @@ Users can bookmark items from the item page. They can view their bookmarks from 
 ## Checkout Page
 
 Users can purchase items from the item page. They will be redirected to the checkout page where they can select a payment method and address for the purchase.
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/98c5e45e-9bf2-447d-ba6d-d223298e9b55)
+
 
 ## Codebase
 
