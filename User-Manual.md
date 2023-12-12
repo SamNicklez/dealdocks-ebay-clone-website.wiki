@@ -19,8 +19,12 @@ The home screen displays suggested items for the user. If the user has bookmarke
 
 Users can view details about an item by clicking on the item link from the search page or home screen. The item page displays the item's details and allows users to purchase the item if it has not been purchased yet.
 
+### Unpurchased Item
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/ec9a534b-4482-4e56-94e0-b206e83188d8)
+
 ### Purchased Item
-<img width="587" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/99adf7d2-b533-4f12-b0c4-21608240d5c3">
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/47aac5e2-8227-4d00-ab02-43f4c4e7630a)
+
 
 
 ## List Item Page
