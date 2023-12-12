@@ -63,7 +63,7 @@ Users can view and edit their profile information, including their addresses and
 
 ## Edit Profile Screen
 
-Users can add and delete addresses and payment methods from the edit profile screen. They can also view their purchases and the addresses associated with them.
+Users can add and delete addresses and payment methods from the edit profile screen. Only one address or payment method can be added at a time. To add one, fill out the required spots and select "Add Payment Method" or "Add Address". To delete an address, select an address from the drop down and select "Delete Address" or "Delete Payment Method"
 
 ### Adding Addresses and Payment Methods
 <img width="639" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/b80c38ae-4ef0-4969-ba62-6fe34c285861">
