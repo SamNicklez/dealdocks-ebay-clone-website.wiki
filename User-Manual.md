@@ -9,7 +9,7 @@ This application is a marketplace platform where users can list items for sale, 
 ### User Registration and Login
 
 Users can register and log in to the application. If a user isn't logged in, they will see this page. 
-<img width="1423" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e2a6403b-5ec5-49f9-993d-e31159487c3f">
+
 
 
 ### HomeScreen
