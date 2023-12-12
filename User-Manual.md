@@ -43,8 +43,8 @@ To list an item, you have to put a title, price, and image. You also have the op
 
 ### Input Item Details
 
-<img width="973" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e94dd80e-c1ed-4627-b289-3954073bd137", style="display: block; margin-bottom: -10px"/>
-<img src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e94dd80e-c1ed-4627-b289-3954073bd137" alt="alt text" style="display: block; margin-bottom: -10px"/>
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/46d58fb2-6065-4d23-b245-05205f2c6c15)
+
 <img width="971" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/aa6453ed-69a5-4f90-a831-97396dc6cb9e">
 
 
