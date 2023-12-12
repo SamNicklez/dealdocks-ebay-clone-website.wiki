@@ -38,8 +38,13 @@ Users can view details about an item by clicking on the item link from the searc
 
 
 ## List Item Page
+To list an item, you have to put a title, price, and image. You also have the optional entries of weight and dimensions. On this page, a seller will also see how much money the company will take from their listing price.
+### Input Item Details
+
 <img width="973" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e94dd80e-c1ed-4627-b289-3954073bd137">
+
 <img width="971" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/aa6453ed-69a5-4f90-a831-97396dc6cb9e">
+### Input Item Images 
 <img width="593" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/479f8028-0f49-48fb-a2f7-47fa79c2852e">
 
 
