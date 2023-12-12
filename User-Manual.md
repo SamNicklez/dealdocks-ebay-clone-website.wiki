@@ -82,17 +82,10 @@ Users can purchase items from the item page. They will be redirected to the chec
 ![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/98c5e45e-9bf2-447d-ba6d-d223298e9b55)
 
 
-## Codebase
+## Other Questions
+Please check the FAQ Page for any other questions. This page can be found by going to your profile and selecting the "FAQ Page" button. If you aren't logged in, simply click on an item, click the sellers name, and press the "FAQ Page" button there. You will be directed to the page below.
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/35698a8f-b481-4cc2-8b53-67d801b59521)
 
-The codebase is written in Ruby on Rails and uses a PostgreSQL database. The front end is written in HAML and CSS. The application follows the MVC (Model-View-Controller) design pattern.
 
-## Getting Started
 
-To get started with the application, clone the repository and install the required gems using Bundler:
-
-The application will be available at `http://localhost:3000`.
-
-## Contributing
-
-Contributions are welcome. Please fork the repository and create a pull request with your changes.
 
