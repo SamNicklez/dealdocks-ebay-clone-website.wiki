@@ -23,7 +23,9 @@ Users can view details about an item by clicking on the item link from the searc
 
 
 <img width="973" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/e94dd80e-c1ed-4627-b289-3954073bd137">
-![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/685eae59-22b5-4bb7-9c3e-58ebf98109bc)
+
+<img width="971" alt="image" src="https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/aa6453ed-69a5-4f90-a831-97396dc6cb9e">
+
 
 
 ### Profile Screen
