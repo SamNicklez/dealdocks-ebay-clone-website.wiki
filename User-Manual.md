@@ -13,8 +13,13 @@ Users can register and log in to the application. If a user isn't logged in, the
 
 ## HomeScreen
 
-The home screen displays suggested items for the user. If the user has bookmarked items, these will be displayed. If there are less than 4 bookmarked items, other items will be displayed to fill up the space.
+The home screen displays suggested items for the user. If the user has bookmarked items, these will be displayed. If there are less than 4 bookmarked items, other items will be displayed to fill up the space. Below the Items for Sale, your items for sale will be listed. Click on any of the categories to pull up all of the items in that category. Click on any of the items to see more specific information on the items. 
 ![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/1fb22ab4-404d-44b9-bbe9-3ab310c1f3e9)
+
+## Navigation Bar
+
+The Navigation Bar has a Deal Docks button that will take you to the home page, a search bar where you can search for items, a "Sell Item" button that takes you to list an item, a "Profile" button that takes you to the profile page, and a "Logout" button to sign out. 
+![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/7fbfa39f-7de0-4f21-941d-0d75ed133b1f)
 
 
 ## Item Page
@@ -26,7 +31,6 @@ Users can view details about an item by clicking on the item link from the searc
 
 ### Purchased Item
 ![image](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/assets/77951160/47aac5e2-8227-4d00-ab02-43f4c4e7630a)
-
 
 
 ## List Item Page
