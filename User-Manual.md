@@ -2,7 +2,7 @@
 
 ## Overview
 
-This application is a marketplace platform where users can list items for sale, search for items, and purchase them. Users can also bookmark items, view their profile, and edit their profile information.
+This application is a marketplace platform where users can list items for sale, search for items, and purchase them. Users can also bookmark items, view their profiles, and edit their profile information. It is hosted on Heroku and is available at [Heroku Link](https://arcane-cove-64648-0b1ea4948e0d.herokuapp.com/)
 
 ## Features
 
