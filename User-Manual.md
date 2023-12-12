@@ -10,7 +10,7 @@ This application is a marketplace platform where users can list items for sale, 
 
 Users can register and log in to the application. The user model is defined in the [User](file:///c%3A/Users/lukef/SELT_REPOS/SELT_Final_Project/.gitignore#111%2C3-111%2C3) class.
 
-### Home Screen
+### HomeScreen
 
 The home screen displays suggested items for the user. If the user has bookmarked items, these will be displayed. If there are less than 4 bookmarked items, other items will be displayed to fill up the space.
 
