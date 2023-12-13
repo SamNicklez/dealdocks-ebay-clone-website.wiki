@@ -1,5 +1,6 @@
 # [&#x200B;](#)Meeting Minutes Navigation
 - [Home](https://github.com/uiowahjmjohnsonselt2023/SELT_Final_Project/wiki)
+- [12-12-2023 In person meeting](#12-12-2023-Presentation-Meeting)
 - [12-9-2023 In person meeting](#12-9-2023-Final-Meeting)
 - [12-6-2023 In Person meeting with Adnane](#12-6-2023-Project-Owner-Meeting-with-Adnane)
 - [12-4-2023 In person meeting](#12-4-2023-in-person-meeting)
@@ -10,6 +11,20 @@
 - [10/31/2023 In person meeting](#10-31-2023-in-person-meeting)
 
 # [&#x200B;](#)Minutes:
+
+# 12-12-2023 Presentation Meeting
+[&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
+
+[&#x200B;](#)Agenda:
+1. Go over presentation requirements
+2. Talk about approach to presentation on Thursday
+3. Make sure everyone is on the same page before tomorrows final meeting
+
+[&#x200B;](#)Action Items:
+1. Meet 12/13/2023 @ 12:30pm to finish the presentation
+
+**Minutes Prepared By:** Sam Nicklaus
+---
 
 # 12-9-2023 Final Meeting
 [&#x200B;](#)Attended by Luke Farmer, Sam Loecke, Cole Arduser and Sam Nicklaus
